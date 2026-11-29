@@ -4,27 +4,27 @@
 class Tickloop < Formula
   desc "Terminal AI agent for code and office work, driven by live Ticks"
   homepage "https://tickloop.ai"
-  version "0.2.76"
+  version "0.2.78"
 
   on_macos do
     on_arm do
-      url "https://github.com/tickloopai/homebrew-tap/releases/download/v0.2.76/tickloop-aarch64-apple-darwin.tar.gz"
-      sha256 "107a30c91ad64298e47ff180d236e20ae179aea0d44a30b6326f0f3b94f43714"
+      url "https://github.com/tickloopai/homebrew-tap/releases/download/v0.2.78/tickloop-aarch64-apple-darwin.tar.gz"
+      sha256 "25d05096aa3e17988b751030b544bcbf8604de5c1f69ada9c5146f9d7a40eded"
     end
     on_intel do
-      url "https://github.com/tickloopai/homebrew-tap/releases/download/v0.2.76/tickloop-x86_64-apple-darwin.tar.gz"
-      sha256 "5730713ba4e6a392dccba5d419586088fef518836232629efa4d723c7bb04403"
+      url "https://github.com/tickloopai/homebrew-tap/releases/download/v0.2.78/tickloop-x86_64-apple-darwin.tar.gz"
+      sha256 "1c12a162b16a89a4320d6ee2650cc6eacc2d6b5885fc7068d76a0ecdcd3020df"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tickloopai/homebrew-tap/releases/download/v0.2.76/tickloop-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "a4a6fec23d0cc09c8a15d8a7b23b131237c296f325836d6ccc2841bce38def0f"
+      url "https://github.com/tickloopai/homebrew-tap/releases/download/v0.2.78/tickloop-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "c1931ba51c9d5e9d55ded7a0abe21f0625d25e550a36208a9196f81af75fe2db"
     end
     on_intel do
-      url "https://github.com/tickloopai/homebrew-tap/releases/download/v0.2.76/tickloop-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "fa8606486213a9d0e8f99a1e940d13d7d0cdb8b8362bfd676f99ea516312aed8"
+      url "https://github.com/tickloopai/homebrew-tap/releases/download/v0.2.78/tickloop-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "6f3331a4dd21dcb15cd1e132fb01762d53613d7549896dd5913ebe155af821e1"
     end
   end
 
